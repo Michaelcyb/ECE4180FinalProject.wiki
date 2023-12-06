@@ -2,7 +2,7 @@
 
 ## Team Members: Xiuyuan Sun, Yubo Cheng
 
-Watch our project demo on Youtube: [ECE 4180 Final Project Demo - YouTube](https://www.youtube.com/shorts/NgoWwHDYPSY)
+Watch our project demo on YouTube: [ECE 4180 Final Project Demo - YouTube](https://www.youtube.com/shorts/NgoWwHDYPSY)
 
 ## Project Idea
 
