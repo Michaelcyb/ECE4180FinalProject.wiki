@@ -155,14 +155,14 @@ class Car:
         """Stop the car."""
         self.motor_left.stop()
         self.motor_right.stop()
-
-    def get_distance(self):
-        """Get the distance measured by the sonar."""
-        return self.measure.get_distance()
-
+   
     def get_speed(self):
         """Get the current speed of the car."""
         return self.motor_speed
+    
+    def get_distance(self):
+        """Get the distance measured by the sonar."""
+        return self.measure.get_distance()
 
     def cleanup(self):
         """Clean up GPIO settings."""
