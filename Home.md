@@ -507,14 +507,6 @@ def handle_event(status):
     elif status == "stop":
         car.stop()
 
-@get("/")
-def index():
-    """
-    Serves the index page.
-    """
-    print("Requesting index.html")
-    return template("index.html")
-
 @post("/cmd")
 def cmd():
     """
@@ -523,6 +515,14 @@ def cmd():
     command = request.body.read().decode()
     handle_event(command)
     return "OK"
+
+@get("/")
+def index():
+    """
+    Serves the index page.
+    """
+    print("Requesting index.html")
+    return template("index.html")
 
 @get("/info")
 def info():
